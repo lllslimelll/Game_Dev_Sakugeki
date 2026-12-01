@@ -23,13 +23,23 @@ Animator::~Animator(void)
 {
 }
 
-void Animator::Add(int type, float speed, int animHandle)
+void Animator::Add(int type, float speed, ResourceManager::SRC src)
 {
     Animation animation;
-    animation.model = animHandle;
     animation.animIndex = -1;
     Add(type, speed, animation);
+    sources_.emplace(type, src);
 }
+
+void Animator::Load(void)
+{
+    auto& resMng = ResourceManager::GetInstance();
+    for (const auto& [type, src] : sources_)
+    {
+        animations_.at(type).model = resMng.Load(src).handleId_;
+    }
+}
+
 
 void Animator::AddFromSelf(int type, float speed, int animIndex)
 {
@@ -134,6 +144,7 @@ void Animator::Update(void)
 void Animator::Release(void)
 {
     animations_.clear();
+    sources_.clear();
 }
 
 int Animator::GetPlayType(void) const

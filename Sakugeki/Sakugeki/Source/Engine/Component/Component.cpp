@@ -11,6 +11,10 @@ Component::~Component()
 {
 }
 
+void Component::Load()
+{
+}
+
 void Component::Init()
 {
 }

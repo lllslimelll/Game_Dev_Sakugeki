@@ -12,23 +12,16 @@ Tree::Tree(CollisionManager& collisionMng)
 	:
 	GameObject()
 {
-	mesh_ = AddComponent<Mesh>();
+	auto* mesh = AddComponent<Mesh>(ResourceManager::SRC::STAGE_TREE);  
 	// â~é¸ÇÃã´äEê¸ÉRÉâÉCÉ_
 	//AddComponent<CircleBoundaryCollider>(collisionMng, Collider::TAG::WALL, BOUNDARY_RADIUS);
-	AddComponent<MeshCollider>(*mesh_, collisionMng, CollisionLayer::TREE);
+	AddComponent<MeshCollider>(*mesh, collisionMng, CollisionLayer::TREE);
+	AddComponent<MeshRenderer>(*mesh,
+		ResourceManager::SRC::SHADER_VS_TREE, ResourceManager::SRC::SHADER_PS_TREE);
 }
 
 Tree::~Tree(void)
 {
-}
-
-void Tree::Load(void)
-{
-	mesh_->SetHandle(
-		resMng_.Load(ResourceManager::SRC::STAGE_TREE).handleId_);
-
-	resMng_.Load(ResourceManager::SRC::SHADER_VS_TREE);
-	resMng_.Load(ResourceManager::SRC::SHADER_PS_TREE);
 }
 
 void Tree::Update(void)
@@ -41,11 +34,4 @@ void Tree::InitTransform(void)
 	transform_.pos = Vector3::ZERO;
 
 	transform_.Update();
-}
-
-void Tree::InitRenderer(void)
-{
-	AddComponent<MeshRenderer>(
-		*mesh_,
-		ResourceManager::SRC::SHADER_VS_TREE, ResourceManager::SRC::SHADER_PS_TREE);
 }

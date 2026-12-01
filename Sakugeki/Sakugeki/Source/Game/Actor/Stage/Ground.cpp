@@ -11,27 +11,16 @@
 
 Ground::Ground(CollisionManager& collisionMng)
 	:
-	GameObject(),
-	mesh_(nullptr)
+	GameObject()
 {
-	mesh_ = AddComponent<Mesh>();
-	// メッシュコライダ
-	AddComponent<MeshCollider>(*mesh_, collisionMng, CollisionLayer::GROUND);
+	auto* mesh = AddComponent<Mesh>(ResourceManager::SRC::STAGE_GROUND);   // Tree は STAGE_TREE
+	AddComponent<MeshCollider>(*mesh, collisionMng, CollisionLayer::GROUND);
+	AddComponent<MeshRenderer>(*mesh,
+		ResourceManager::SRC::SHADER_VS_GROUND, ResourceManager::SRC::SHADER_PS_GROUND);
 }
 
 Ground::~Ground(void)
 {
-}
-
-void Ground::Load(void)
-{
-	// モデル
-	mesh_->SetHandle(
-		resMng_.Load(ResourceManager::SRC::STAGE_GROUND).handleId_);
-
-	// シェーダー
-	resMng_.Load(ResourceManager::SRC::SHADER_VS_GROUND);
-	resMng_.Load(ResourceManager::SRC::SHADER_PS_GROUND);
 }
 
 void Ground::Update(void)
@@ -44,10 +33,4 @@ void Ground::InitTransform(void)
 	transform_.pos = Vector3::ZERO;
 
 	transform_.Update();
-}
-
-void Ground::InitRenderer(void)
-{
-	AddComponent<MeshRenderer>(
-		*mesh_, ResourceManager::SRC::SHADER_VS_GROUND, ResourceManager::SRC::SHADER_PS_GROUND);
 }

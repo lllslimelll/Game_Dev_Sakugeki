@@ -32,7 +32,7 @@ void Application::Init(void)
 
 	// ウィンドウサイズ
 	SetGraphMode(SCREEN_SIZE_X, SCREEN_SIZE_Y, COLOR_BIT_DEPTH);
-	ChangeWindowMode(false);
+	ChangeWindowMode(true);
 
 	// FPS制御初期化
 	fpsController_ = std::make_unique<FpsController>(FRAME_RATE);

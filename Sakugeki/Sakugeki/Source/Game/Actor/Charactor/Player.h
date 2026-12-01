@@ -2,7 +2,6 @@
 #include "../../../Engine/Math/Vector3.h"
 #include "../../../Engine/GameObject/GameObject.h"
 
-class Mesh;
 class Camera;
 class CollisionManager;
 
@@ -16,18 +15,15 @@ public:
 
 	~Player(void) override;
 
-	// リソースロード
-	void Load() override;
-
 private:
 
 	// 初期化
 	// 大きさ、回転、座標
 	void InitTransform() override;
 	// 描画設定
-	void InitRenderer() override;
+	void InitRenderer() override {};
 	// アニメーション
-	void InitAnimation() override;
+	void InitAnimation() override {};
 	// 個別処理
 	void InitPost() override;
 
@@ -46,6 +42,4 @@ private:
 	static inline const Vector3 COL_CAPSULE_DOWN_LOCAL_POS = { 0.0f, 30.0f, 0.0f };
 	// 衝突判定用カプセル
 	static constexpr float COL_CAPSULE_RADIUS = 20.0f;
-
-	Mesh* mesh_;
 };

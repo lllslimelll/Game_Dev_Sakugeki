@@ -3,15 +3,21 @@
 #include "../GameObject/GameObject.h"
 #include "Mesh.h"
 
-Mesh::Mesh(GameObject& gameObject)
+Mesh::Mesh(GameObject& gameObject, ResourceManager::SRC src)
 	:
 	Component(gameObject),
+	src_(src),
 	handle_(-1)
 {
 }
 
 Mesh::~Mesh(void)
 {
+}
+
+void Mesh::Load(void)
+{
+	handle_ = ResourceManager::GetInstance().Load(src_).handleId_;
 }
 
 void Mesh::Init(void)
@@ -22,11 +28,6 @@ void Mesh::Init(void)
 void Mesh::Update(void)
 {
 	ApplyTransform();
-}
-
-void Mesh::SetHandle(int handle)
-{
-	handle_ = handle;
 }
 
 int Mesh::GetHandle(void) const

@@ -11,9 +11,6 @@ public:
 
 	~SkyBox() override;
 
-	// リソースロード
-	void Load(void) override;
-
 	// 更新
 	void Update(void) override;
 
@@ -26,7 +23,7 @@ protected:
 	// 大きさ、回転、座標
 	void InitTransform() override;
 	// 描画設定
-	void InitRenderer() override;
+	void InitRenderer() override {};
 	// アニメーション
 	void InitAnimation() override {};
 	// 個別処理

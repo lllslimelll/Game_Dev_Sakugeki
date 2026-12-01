@@ -21,7 +21,7 @@ public:
 	virtual ~GameObject();
 
 	// リソースロード
-	virtual void Load() = 0;
+	virtual void Load();
 
 	// 初期化
 	void Init(void);

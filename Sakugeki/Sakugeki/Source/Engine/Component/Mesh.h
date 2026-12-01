@@ -1,25 +1,29 @@
 #pragma once
+#include "../Resource/ResourceManager.h"
 #include "Component.h"
 
-// メッシュを担当するコンポーネントクラス
+// メッシュを担当するコンポーネント
+// モデルを持ち、持ち主の Transform をモデルに反映する
 class Mesh : public Component
 {
 public:
 
 	// コンストラクタ
-	explicit Mesh(GameObject& gameObject);
+	// gameObject : 持ち主の GameObject
+	// src        : 使うモデル
+	Mesh(GameObject& gameObject, ResourceManager::SRC src);
 
 	// デストラクタ
 	~Mesh(void) override;
 
-	// 初期化（最初の位置をモデルに反映する。MeshCollider の衝突情報の構築より前に必要）
+	// ロード
+	void Load(void) override;
+
+	// 初期化
 	void Init(void) override;
 
 	// 更新（その時点の位置をモデルに反映する）
 	void Update(void) override;
-
-	// モデルのハンドルを設定
-	void SetHandle(int handle);
 
 	// モデルのハンドル
 	int GetHandle(void) const;
@@ -28,6 +32,9 @@ public:
 	bool HasHandle(void) const;
 
 private:
+
+	// 使うモデル
+	ResourceManager::SRC src_;
 
 	// モデルのハンドル
 	int handle_;

@@ -21,16 +21,26 @@ public:
 		ResourceManager::SRC vertexShader, ResourceManager::SRC pixelShader);
 
 	// デストラクタ
-	~MeshRenderer(void) override;
+	~MeshRenderer() override;
+
+	// ロード
+	void Load() override;
+
+	// 初期化
+	void Init() override;
 
 	// 描画
-	void Draw(void) override;
+	void Draw() override;
 
 private:
 
 	const Mesh& mesh_;
 
-	// マテリアル（renderer_ が参照するので、先に宣言する）
+	// 使うシェーダー
+	ResourceManager::SRC vertexShader_;
+	ResourceManager::SRC pixelShader_;
+
+	// マテリアル
 	std::unique_ptr<Material> material_;
 
 	// 描画

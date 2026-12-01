@@ -18,6 +18,9 @@ public:
 	Component(const Component&) = delete;
 	Component& operator=(const Component&) = delete;
 
+	// ロード
+	virtual void Load();
+
 	// 初期化
 	virtual void Init();
 

@@ -14,13 +14,6 @@ SkyBox::~SkyBox()
 {
 }
 
-void SkyBox::Load(void)
-{
-	// モデル読み込み
-	//transform_.SetModel(resMng_.Load(		
-	//	ResourceManager::SRC::SKY_DOME).handleId_);
-}
-
 void SkyBox::Update(void)
 {
 
@@ -32,10 +25,6 @@ void SkyBox::Draw(void)
 }
 
 void SkyBox::InitTransform(void)
-{
-}
-
-void SkyBox::InitRenderer()
 {
 }
 

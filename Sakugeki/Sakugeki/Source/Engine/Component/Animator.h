@@ -2,6 +2,7 @@
 #include <string>
 #include <map>
 #include "Component.h"
+#include "../Resource/ResourceManager.h"  
 
 class Mesh;
 
@@ -27,8 +28,11 @@ public:
     // デストラクタ
     ~Animator(void) override;
 
-    // アニメーションデータを追加
-    void Add(int type, float speed, int animHandle);
+    // アニメーションを追加する
+    void Add(int type, float speed, ResourceManager::SRC src);
+
+    // 追加されたアニメーションの素材を読み込む
+    void Load(void) override;
 
     // 自身のモデルに組み込まれたアニメーションを追加
     void AddFromSelf(int type, float speed, int animIndex);
@@ -61,6 +65,9 @@ public:
 private:
 
     const Mesh& mesh_;
+
+    // 種類別の読み込む素材
+    std::map<int, ResourceManager::SRC> sources_;
 
     // 種類別のアニメーションデータ
     std::map<int, Animation> animations_;

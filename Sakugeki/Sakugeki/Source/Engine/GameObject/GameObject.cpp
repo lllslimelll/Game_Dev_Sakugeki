@@ -14,6 +14,14 @@ GameObject::~GameObject()
 {
 }
 
+void GameObject::Load()
+{
+	for (auto& component : components_)
+	{
+		component->Load();
+	}
+}
+
 void GameObject::Init()
 {
 	// Transform初期化
