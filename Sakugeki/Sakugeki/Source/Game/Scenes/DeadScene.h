@@ -21,8 +21,6 @@ private:
         MAX,
     };
 
-    MENU menu_;
-
     void UpdateMenu(void);
     void DrawMenu(void);
 };

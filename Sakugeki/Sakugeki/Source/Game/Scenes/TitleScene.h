@@ -2,8 +2,6 @@
 #include <memory>
 #include "../../Engine/Scene/SceneBase.h"
 
-class Menu;
-
 class TitleScene : public SceneBase
 {
 public:
@@ -28,18 +26,6 @@ public:
 
 private:
 
-	// メニュー項目
-	enum class MENU
-	{
-		GAME_START,
-		OPTION,
-		QUIT_GAME,
-		MAX
-	};
-
 	void DrawTitle(void)  const;
 	void DrawMenu(void)   const;
-
-	// メニュー
-	std::unique_ptr<Menu> menu_;
 };

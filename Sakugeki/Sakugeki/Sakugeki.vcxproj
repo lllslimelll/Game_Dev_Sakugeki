@@ -172,7 +172,6 @@
     <ClCompile Include="Source\Engine\Component\CharacterMover.cpp" />
     <ClCompile Include="Source\Engine\Math\Matrix3D.cpp" />
     <ClCompile Include="Source\Engine\Scene\AsyncLoadingScreen.cpp" />
-    <ClCompile Include="Source\Game\UI\Menu.cpp" />
     <ClCompile Include="Source\Engine\Component\Collider\CircleBoundaryCollider.cpp" />
     <ClCompile Include="Source\Engine\Audio\Audio.cpp" />
     <ClCompile Include="Source\Engine\Common\Fader.cpp" />
@@ -243,7 +242,6 @@
     <ClInclude Include="Source\Engine\Component\CharacterMover.h" />
     <ClInclude Include="Source\Engine\Math\Matrix3D.h" />
     <ClInclude Include="Source\Engine\Scene\AsyncLoadingScreen.h" />
-    <ClInclude Include="Source\Game\UI\Menu.h" />
     <ClInclude Include="Source\Engine\Component\Collider\CircleBoundaryCollider.h" />
     <ClInclude Include="Source\Engine\Audio\Audio.h" />
     <ClInclude Include="Source\Engine\Common\Fader.h" />

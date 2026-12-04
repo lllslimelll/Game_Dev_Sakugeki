@@ -34,16 +34,6 @@ void DeadScene::Draw(void)
 
 void DeadScene::UpdateMenu(void)
 {
-    switch (menu_)
-    {
-    case MENU::RETRY:
-        sceMng_.ChangeScene(std::make_unique<GameScene>());
-        break;
-    case MENU::TITLE:
-        sceMng_.ChangeScene(std::make_unique<TitleScene>());;
-        break;
-    default: break;
-    }
 }
 
 void DeadScene::DrawMenu(void)
