@@ -3,9 +3,9 @@
 class World;
 class Camera;
 
-// ƒJƒƒ‰‚ğ¶¬
+// ã‚«ãƒ¡ãƒ©ã‚’ç”Ÿæˆ
 namespace CameraFactory
 {
-	// ƒvƒŒƒCƒ„[‚ğ’Ç‚¤ƒƒCƒ“ƒJƒƒ‰‚ğì‚èAWorld ‚É“ü‚ê‚é
+	// ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã‚’è¿½ã†ãƒ¡ã‚¤ãƒ³ã‚«ãƒ¡ãƒ©ã‚’ä½œã‚Šã€World ã«å…¥ã‚Œã‚‹
 	Camera& CreateMainCamera(World& world);
 }

@@ -6,9 +6,8 @@
 #include "../../Engine/GameObject/World.h"
 #include "../../Engine/Component/Health.h"
 #include "../Actor/Charactor/Player.h"
-#include "../Actor/Stage/Ground.h"
-#include "../Actor/Stage/Tree.h"
 #include "../Actor/Camera.h"
+#include "../Factory/StageFactory.h"
 #include "../Factory/CameraFactory.h" 
 #include "../UI/Player/HPGauge.h"
 #include "../Common/CollisionLayer.h"
@@ -28,8 +27,9 @@ GameScene::GameScene(void)
 	// カメラを作る
 	camera_ = &CameraFactory::CreateMainCamera(*world_);
 
-	world_->AddObject(std::make_unique<Ground>(collisionMng));
-	world_->AddObject(std::make_unique<Tree>(collisionMng));
+	// ステージ
+	StageFactory::CreateGround(*world_);
+	StageFactory::CreateTree(*world_);
 
 	auto player = std::make_unique<Player>(*camera_, collisionMng);
 	player_ = player.get();

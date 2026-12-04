@@ -10,7 +10,7 @@
 
 namespace
 {
-	// �J�����̑́i���j�̔��a
+	// カメラの体（球）の半径
 	constexpr float COL_RADIUS = 50.0f;
 }
 
