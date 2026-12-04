@@ -6,9 +6,6 @@
 #include "../Common/Transform.h"
 #include "../Component/Component.h"
 
-class ResourceManager;
-class SceneManager;
-
 class GameObject final
 {
 
