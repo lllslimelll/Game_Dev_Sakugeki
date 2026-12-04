@@ -4,12 +4,10 @@
 #include "../../Engine/Core/Application.h"
 #include "../../Engine/Debug/DebugSystem.h"
 #include "../../Engine/GameObject/World.h"
-#include "../../Engine/Component/Health.h"
 #include "../Actor/Charactor/Player.h"
 #include "../Actor/Camera.h"
 #include "../Factory/StageFactory.h"
 #include "../Factory/CameraFactory.h" 
-#include "../UI/Player/HPGauge.h"
 #include "../Common/CollisionLayer.h"
 #include "PauseScene.h"
 #include "GameScene.h"
@@ -19,8 +17,7 @@ GameScene::GameScene(void)
 	SceneBase(),
 	world_(std::make_unique<World>()),
 	camera_(nullptr),
-	player_(nullptr),
-	hpGauge_(nullptr)
+	player_(nullptr)
 {
 	CollisionManager& collisionMng = world_->GetCollisionManager();
 
@@ -34,14 +31,10 @@ GameScene::GameScene(void)
 	auto player = std::make_unique<Player>(*camera_, collisionMng);
 	player_ = player.get();
 	world_->AddObject(std::move(player));
-
-	// UI
-	hpGauge_ = std::make_unique<HPGauge>(*player_->GetComponent<Health>());
 }
 
 GameScene::~GameScene(void)
 {
-	if (hpGauge_) { hpGauge_->Release(); }
 	if (world_) { world_->Release(); }
 }
 
@@ -66,15 +59,11 @@ void GameScene::Init(void)
 	// カメラはプレイヤーを追従
 	camera_->ChangeMode(Camera::MODE::FOLLOW);
 	camera_->SetFollow(&player_->GetTransform());
-
-	// UI
-	hpGauge_->Init();
 }
 
 void GameScene::Update(void)
 {
 	world_->Update();
-	hpGauge_->Update(sceMng_.GetDeltaTime());
 
 	// ポーズ
 	if (input_.IsTriggered(Input::Command::PAUSE))
@@ -89,5 +78,4 @@ void GameScene::Draw(void)
 
 	camera_->SetBeforeDraw();
 	world_->Draw();
-	hpGauge_->Draw();
 }

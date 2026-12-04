@@ -5,7 +5,6 @@
 class World;
 class Camera;
 class Player;
-class HPGauge;
 
 class GameScene : public SceneBase
 {
@@ -37,7 +36,4 @@ private:
 	// オブジェクト
 	Camera* camera_;
 	Player* player_;
-
-	// UI
-	std::unique_ptr<HPGauge> hpGauge_;
 };
