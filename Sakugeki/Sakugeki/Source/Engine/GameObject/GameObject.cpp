@@ -1,11 +1,7 @@
-#include "../../Engine/Resource/ResourceManager.h"
-#include "../../Engine/Scene/SceneManager.h" 
 #include "GameObject.h"
 
 GameObject::GameObject()
 	: 
-	resMng_(ResourceManager::GetInstance()),
-	scnMng_(SceneManager::GetInstance()),
 	transform_()
 {
 }
@@ -24,18 +20,6 @@ void GameObject::Load()
 
 void GameObject::Init()
 {
-	// Transform初期化
-	InitTransform();
-
-	// 描画設定の初期化
-	InitRenderer();
-
-	// アニメーションの初期化
-	InitAnimation();
-
-	// 初期化後の個別処理
-	InitPost();
-
 	// コンポーネントの初期化
 	for (auto& component : components_)
 	{

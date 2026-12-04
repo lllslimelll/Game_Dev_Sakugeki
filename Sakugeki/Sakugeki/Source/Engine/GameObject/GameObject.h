@@ -9,7 +9,7 @@
 class ResourceManager;
 class SceneManager;
 
-class GameObject
+class GameObject final
 {
 
 public:
@@ -18,24 +18,24 @@ public:
 	GameObject();
 
 	// デストラクタ
-	virtual ~GameObject();
+	~GameObject();
 
-	// リソースロード
-	virtual void Load();
+	// ロード
+	void Load(void);
 
 	// 初期化
 	void Init(void);
 
 	// 更新
-	virtual void Update();
+	void Update(void);
 	// 後更新
 	void LateUpdate(void);
 
 	// 描画
-	virtual void Draw();
+	void Draw(void);
 
 	// 解放
-	virtual void Release();
+	void Release(void);
 
 	// コンポーネントを追加する
 	template <class T, class... Args>
@@ -65,25 +65,15 @@ public:
 		return nullptr;
 	}
 
-
 	// 大きさ、回転、座標等の取得
 	const Transform& GetTransform() const;
 	Transform& GetTransform();
 
-protected:
+private:
 
-	// シングルトン参照
-	ResourceManager& resMng_;
-	SceneManager& scnMng_;
-
-	// モデル制御の基本情報
+	// 大きさ、回転、座標
 	Transform transform_;
 
 	// 所有しているコンポーネント
 	std::vector<std::unique_ptr<Component>> components_;
-
-	virtual void InitTransform() {}
-	virtual void InitRenderer() {}
-	virtual void InitAnimation() {}
-	virtual void InitPost() {}
 };
