@@ -11,7 +11,6 @@
 #include "../../../Game/Component/PlayerController.h"
 #include "../../../Engine/Component/CharacterMover.h"
 #include "../../../Engine/Component/CharacterController.h"
-#include "../../../Engine/Component/Health.h"  
 #include "../../../Game/Scenes/TitleScene.h"
 #include "../../../Game/Common/CollisionLayer.h"
 #include "../../../Game/Actor/Charactor/Player.h"
@@ -27,14 +26,6 @@ Player::Player(const Camera& camera, CollisionManager& collisionMng)
 	auto* mover = AddComponent<CharacterMover>();
 	AddComponent<CharacterController>(collisionMng);
 	auto* mesh = AddComponent<Mesh>(SRC::PLAYER);
-
-	// 体力。死んだら操作を受け付けない
-	auto* health = AddComponent<Health>(MAX_HP);
-	health->SetOnDeath([controller]() 
-		{ 
-		SceneManager::GetInstance().ChangeScene(std::make_unique<TitleScene>());
-		controller->SetEnabled(false); 
-		});
 
 	// カプセルコライダ
 	AddComponent<CapsuleCollider>(collisionMng, CollisionLayer::PLAYER,

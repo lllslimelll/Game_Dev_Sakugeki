@@ -163,12 +163,10 @@
     <ClCompile Include="Source\Engine\Component\Mesh.cpp" />
     <ClCompile Include="Source\Game\Common\CollisionLayer.cpp" />
     <ClCompile Include="Source\Game\Scenes\FirstScene.cpp" />
-    <ClCompile Include="Source\Game\UI\Player\HPGauge.cpp" />
     <ClCompile Include="Source\Engine\Component\CharacterController.cpp" />
     <ClCompile Include="Source\Engine\Component\Collider\NarrowPhase.cpp" />
     <ClCompile Include="Source\Engine\Component\Collider\CollisionManager.cpp" />
     <ClCompile Include="Source\Engine\Component\MeshRenderer.cpp" />
-    <ClCompile Include="Source\Engine\Component\Health.cpp" />
     <ClCompile Include="Source\Engine\Component\Component.cpp" />
     <ClCompile Include="Source\Game\Component\PlayerController.cpp" />
     <ClCompile Include="Source\Engine\Component\CharacterMover.cpp" />
@@ -211,7 +209,6 @@
     <ClCompile Include="Source\Engine\Scene\Loading.cpp" />
     <ClCompile Include="Source\Engine\Math\Vector3.cpp" />
     <ClCompile Include="Source\Engine\Math\UtilityMath.cpp" />
-    <ClCompile Include="Source\Game\UI\UIDraw.cpp" />
     <ClCompile Include="Source\Engine\Debug\StatsPanel.cpp" />
     <ClCompile Include="Source\Game\Factory\StageFactory.cpp" />
     <ClCompile Include="ThirdParty\imgui\imgui_impl_dx11.cpp" />
@@ -236,13 +233,11 @@
     <ClInclude Include="Source\Engine\Debug\DebugConfig.h" />
     <ClInclude Include="Source\Engine\Debug\DebugSetting.h" />
     <ClInclude Include="Source\Game\Common\CollisionLayer.h" />
-    <ClInclude Include="Source\Game\UI\Player\HPGauge.h" />
     <ClInclude Include="Source\Engine\Component\CharacterController.h" />
     <ClInclude Include="Source\Engine\Component\Collider\ContactPoint.h" />
     <ClInclude Include="Source\Engine\Component\Collider\NarrowPhase.h" />
     <ClInclude Include="Source\Engine\Component\Collider\CollisionManager.h" />
     <ClInclude Include="Source\Engine\Component\MeshRenderer.h" />
-    <ClInclude Include="Source\Engine\Component\Health.h" />
     <ClInclude Include="Source\Engine\Component\Component.h" />
     <ClInclude Include="Source\Game\Component\PlayerController.h" />
     <ClInclude Include="Source\Engine\Component\CharacterMover.h" />
@@ -285,7 +280,6 @@
     <ClInclude Include="Source\Engine\Scene\Loading.h" />
     <ClInclude Include="Source\Engine\Math\Vector3.h" />
     <ClInclude Include="Source\Engine\Math\UtilityMath.h" />
-    <ClInclude Include="Source\Game\UI\UIDraw.h" />
     <ClInclude Include="Source\Engine\Debug\StatsPanel.h" />
     <ClInclude Include="Source\Game\Factory\StageFactory.h" />
     <ClInclude Include="ThirdParty\imgui\imgui_impl_dx11.h" />
