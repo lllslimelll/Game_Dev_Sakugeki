@@ -56,6 +56,15 @@ void GameObject::Update()
 	transform_.Update();
 }
 
+void GameObject::LateUpdate()
+{
+	for (auto& component : components_)
+	{
+		if (!component->IsEnabled()) { continue; }
+		component->LateUpdate();
+	}
+}
+
 void GameObject::Draw()
 {
 	// コンポーネントの描画

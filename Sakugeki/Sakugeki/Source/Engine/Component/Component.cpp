@@ -1,3 +1,4 @@
+#include "../GameObject/GameObject.h"  
 #include "Component.h"
 
 Component::Component(GameObject& gameObject)
@@ -23,6 +24,10 @@ void Component::Update()
 {
 }
 
+void Component::LateUpdate()
+{
+}
+
 void Component::Draw()
 {
 }
@@ -39,6 +44,16 @@ GameObject& Component::GetGameObject()
 const GameObject& Component::GetGameObject() const
 {
 	return gameObject_;
+}
+
+Transform& Component::GetTransform()
+{
+	return gameObject_.GetTransform();
+}
+
+const Transform& Component::GetTransform() const
+{
+	return gameObject_.GetTransform();
 }
 
 void Component::SetEnabled(bool isEnabled)

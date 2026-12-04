@@ -1,6 +1,7 @@
 #pragma once
 
 class GameObject;
+class Transform;
 
 // コンポーネントの基底クラス
 class Component
@@ -26,6 +27,8 @@ public:
 
 	// 更新
 	virtual void Update();
+	// 後更新
+	virtual void LateUpdate();
 
 	// 描画
 	virtual void Draw();
@@ -36,6 +39,10 @@ public:
 	// 持ち主の GameObject を取得
 	GameObject& GetGameObject();
 	const GameObject& GetGameObject() const;
+
+	// 持ち主の Transform を取得
+	Transform& GetTransform();
+	const Transform& GetTransform() const;
 
 	// 有効・無効の設定
 	void SetEnabled(bool isEnabled);

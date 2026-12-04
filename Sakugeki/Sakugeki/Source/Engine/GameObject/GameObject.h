@@ -28,6 +28,8 @@ public:
 
 	// 更新
 	virtual void Update();
+	// 後更新
+	void LateUpdate(void);
 
 	// 描画
 	virtual void Draw();
@@ -80,15 +82,8 @@ protected:
 	// 所有しているコンポーネント
 	std::vector<std::unique_ptr<Component>> components_;
 
-	// 大きさ、回転、座標の初期化
-	virtual void InitTransform() = 0;
-
-	// 描画設定の初期化
-	virtual void InitRenderer() = 0;
-
-	// アニメーションの初期化
-	virtual void InitAnimation() = 0;
-
-	// 初期化後の個別処理
-	virtual void InitPost() = 0;
+	virtual void InitTransform() {}
+	virtual void InitRenderer() {}
+	virtual void InitAnimation() {}
+	virtual void InitPost() {}
 };

@@ -42,7 +42,12 @@ void World::Update(void)
 		object->Update();
 	}
 
-	// 全員が動き終わった後に、コライダーの形をデバッグ表示へ渡す
+	for (auto& object : objects_)
+	{
+		object->LateUpdate();
+	}
+
+	// 全員の更新が終わった後に、コライダーの形をデバッグ表示へ渡す
 	collisionMng_->AddDebugShapes();
 }
 
