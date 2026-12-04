@@ -198,12 +198,8 @@
     <ClCompile Include="Source\Engine\Component\Collider\SphereCollider.cpp" />
     <ClCompile Include="Source\Engine\Component\Animator.cpp" />
     <ClCompile Include="Source\Engine\Common\Transform.cpp" />
-    <ClCompile Include="Source\Game\Scenes\DeadScene.cpp" />
     <ClCompile Include="Source\Game\Scenes\GameScene.cpp" />
-    <ClCompile Include="Source\Game\Scenes\OptionScene.cpp" />
-    <ClCompile Include="Source\Game\Scenes\PauseScene.cpp" />
     <ClCompile Include="Source\Engine\Scene\SceneBase.cpp" />
-    <ClCompile Include="Source\Game\Scenes\TitleScene.cpp" />
     <ClCompile Include="Source\Engine\Core\main.cpp" />
     <ClCompile Include="Source\Engine\Scene\Loading.cpp" />
     <ClCompile Include="Source\Engine\Math\Vector3.cpp" />
@@ -269,12 +265,8 @@
     <ClInclude Include="Source\Engine\Component\Collider\SphereCollider.h" />
     <ClInclude Include="Source\Engine\Component\Animator.h" />
     <ClInclude Include="Source\Engine\Common\Transform.h" />
-    <ClInclude Include="Source\Game\Scenes\DeadScene.h" />
     <ClInclude Include="Source\Game\Scenes\GameScene.h" />
-    <ClInclude Include="Source\Game\Scenes\OptionScene.h" />
-    <ClInclude Include="Source\Game\Scenes\PauseScene.h" />
     <ClInclude Include="Source\Engine\Scene\SceneBase.h" />
-    <ClInclude Include="Source\Game\Scenes\TitleScene.h" />
     <ClInclude Include="Source\Engine\Scene\Loading.h" />
     <ClInclude Include="Source\Engine\Math\Vector3.h" />
     <ClInclude Include="Source\Engine\Math\UtilityMath.h" />

@@ -9,7 +9,6 @@
 #include "../Factory/StageFactory.h"
 #include "../Factory/CameraFactory.h" 
 #include "../Common/CollisionLayer.h"
-#include "PauseScene.h"
 #include "GameScene.h"
 
 GameScene::GameScene(void)
@@ -64,12 +63,6 @@ void GameScene::Init(void)
 void GameScene::Update(void)
 {
 	world_->Update();
-
-	// ポーズ
-	if (input_.IsTriggered(Input::Command::PAUSE))
-	{
-		sceMng_.PushOverlay(std::make_unique<PauseScene>());
-	}
 }
 
 void GameScene::Draw(void)
