@@ -4,7 +4,7 @@
 
 class World;
 class Camera;
-class Player;
+class GameObject;
 
 class GameScene : public SceneBase
 {
@@ -35,5 +35,5 @@ private:
 
 	// オブジェクト
 	Camera* camera_;
-	Player* player_;
+	GameObject* player_;
 };

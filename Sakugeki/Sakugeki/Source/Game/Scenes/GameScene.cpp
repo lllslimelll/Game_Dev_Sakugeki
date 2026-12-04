@@ -4,7 +4,8 @@
 #include "../../Engine/Core/Application.h"
 #include "../../Engine/Debug/DebugSystem.h"
 #include "../../Engine/GameObject/World.h"
-#include "../Actor/Charactor/Player.h"
+#include "../../Engine/GameObject/GameObject.h"
+#include "../../Game/Factory/CharacterFactory.h"
 #include "../Actor/Camera.h"
 #include "../Factory/StageFactory.h"
 #include "../Factory/CameraFactory.h" 
@@ -18,18 +19,15 @@ GameScene::GameScene(void)
 	camera_(nullptr),
 	player_(nullptr)
 {
-	CollisionManager& collisionMng = world_->GetCollisionManager();
-
-	// カメラを作る
+	// カメラ
 	camera_ = &CameraFactory::CreateMainCamera(*world_);
 
 	// ステージ
 	StageFactory::CreateGround(*world_);
 	StageFactory::CreateTree(*world_);
 
-	auto player = std::make_unique<Player>(*camera_, collisionMng);
-	player_ = player.get();
-	world_->AddObject(std::move(player));
+	// プレイヤー
+	player_ = &CharacterFactory::CreatePlayer(*world_, *camera_);
 }
 
 GameScene::~GameScene(void)
