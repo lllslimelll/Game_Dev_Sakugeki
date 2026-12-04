@@ -9,6 +9,7 @@
 #include "../Actor/Stage/Ground.h"
 #include "../Actor/Stage/Tree.h"
 #include "../Actor/Camera.h"
+#include "../Factory/CameraFactory.h" 
 #include "../UI/Player/HPGauge.h"
 #include "../Common/CollisionLayer.h"
 #include "PauseScene.h"
@@ -24,11 +25,8 @@ GameScene::GameScene(void)
 {
 	CollisionManager& collisionMng = world_->GetCollisionManager();
 
-	// 3D 空間の中身（World に入れた順に、更新と描画が行われる）
-	// カメラはプレイヤーより後に更新したい（プレイヤーが動いた後の位置を追うため）。
-	// ただしプレイヤーを作るのにカメラが必要なので、作るのだけ先にして、入れるのは最後にする
-	auto camera = std::make_unique<Camera>(collisionMng);
-	camera_ = camera.get();
+	// カメラを作る
+	camera_ = &CameraFactory::CreateMainCamera(*world_);
 
 	world_->AddObject(std::make_unique<Ground>(collisionMng));
 	world_->AddObject(std::make_unique<Tree>(collisionMng));
@@ -36,8 +34,6 @@ GameScene::GameScene(void)
 	auto player = std::make_unique<Player>(*camera_, collisionMng);
 	player_ = player.get();
 	world_->AddObject(std::move(player));
-
-	world_->AddObject(std::move(camera));
 
 	// UI
 	hpGauge_ = std::make_unique<HPGauge>(*player_->GetComponent<Health>());
