@@ -430,3 +430,5 @@ FodyWeavers.xsd
 
 Log.txt
 imgui.ini
+# Archives
+*.zip

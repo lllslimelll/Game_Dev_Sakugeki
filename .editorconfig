@@ -1,0 +1,5 @@
+root = true
+
+# Visual Studio で新しく作るファイルも UTF-8（BOM付き）で保存する
+[*.{h,cpp,hlsl,hlsli}]
+charset = utf-8-bom
