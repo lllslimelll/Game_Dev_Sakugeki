@@ -294,7 +294,7 @@
       <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Assets/Shaders/%(Filename).pso</ObjectFileOutput>
       <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Assets/Shaders/%(Filename).pso</ObjectFileOutput>
     </FxCompile>
-    <FxCompile Include="Source\Game\Shader\Model\Charactor\PlayerVS.hlsl">
+    <FxCompile Include="Source\Game\Shader\Model\Character\PlayerVS.hlsl">
       <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
       <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
       <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
@@ -308,7 +308,7 @@
       <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Assets/Shaders/%(Filename).vso</ObjectFileOutput>
       <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Assets/Shaders/%(Filename).vso</ObjectFileOutput>
     </FxCompile>
-    <FxCompile Include="Source\Game\Shader\Model\Charactor\PlayerPS.hlsl">
+    <FxCompile Include="Source\Game\Shader\Model\Character\PlayerPS.hlsl">
       <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
       <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
       <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>

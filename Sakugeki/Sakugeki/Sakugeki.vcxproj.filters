@@ -94,7 +94,7 @@
     <Filter Include="Source\Game\Shader\Model">
       <UniqueIdentifier>{456D8C27-27CA-5DD6-B01F-13F55DECE21F}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source\Game\Shader\Model\Charactor">
+    <Filter Include="Source\Game\Shader\Model\Character">
       <UniqueIdentifier>{30BF40D3-4176-530B-AE2E-42F2FA6F849B}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source\Game\Shader\Model\Stage">
@@ -475,11 +475,11 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <FxCompile Include="Source\Game\Shader\Model\Charactor\PlayerPS.hlsl">
-      <Filter>Source\Game\Shader\Model\Charactor</Filter>
+    <FxCompile Include="Source\Game\Shader\Model\Character\PlayerPS.hlsl">
+      <Filter>Source\Game\Shader\Model\Character</Filter>
     </FxCompile>
-    <FxCompile Include="Source\Game\Shader\Model\Charactor\PlayerVS.hlsl">
-      <Filter>Source\Game\Shader\Model\Charactor</Filter>
+    <FxCompile Include="Source\Game\Shader\Model\Character\PlayerVS.hlsl">
+      <Filter>Source\Game\Shader\Model\Character</Filter>
     </FxCompile>
     <FxCompile Include="Source\Game\Shader\Model\Stage\GroundPS.hlsl">
       <Filter>Source\Game\Shader\Model\Stage</Filter>
