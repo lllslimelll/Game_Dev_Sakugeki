@@ -3,10 +3,10 @@
 #include <EffekseerForDXLib.h>
 #include "Engine/Scene/SceneBase.h"
 #include "Engine/Scene/AsyncLoadingScreen.h"
-#include "Engine/Common/Fader.h"
+#include "Engine/Scene/Fader.h"
 #include "Engine/Resource/ResourceManager.h"
 #include "Engine/Audio/Audio.h"
-#include "Engine/Scene/ScreenManager.h"
+#include "Engine/Rendering/ScreenManager.h"
 #include "Engine/Core/Application.h"
 #include "Engine/Debug/DebugSystem.h"
 #include "Engine/Scene/SceneManager.h"

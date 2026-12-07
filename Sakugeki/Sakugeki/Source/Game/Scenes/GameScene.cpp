@@ -6,10 +6,10 @@
 #include "Engine/GameObject/World.h"
 #include "Engine/GameObject/GameObject.h"
 #include "Game/Factory/CharacterFactory.h"
-#include "Game/Actor/Camera.h"
+#include "Game/Camera/Camera.h"
 #include "Game/Factory/StageFactory.h"
 #include "Game/Factory/CameraFactory.h" 
-#include "Game/Common/CollisionLayer.h"
+#include "Game/Physics/CollisionLayer.h"
 #include "Game/Scenes/GameScene.h"
 
 GameScene::GameScene(void)

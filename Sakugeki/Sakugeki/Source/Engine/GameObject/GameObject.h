@@ -3,8 +3,8 @@
 #include <memory>
 #include <type_traits>
 #include <utility>
-#include "Engine/Common/Transform.h"
-#include "Engine/Component/Component.h"
+#include "Engine/GameObject/Transform.h"
+#include "Engine/GameObject/Component.h"
 
 class GameObject final
 {

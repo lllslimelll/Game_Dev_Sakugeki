@@ -2,10 +2,10 @@
 #include "Engine/Math/Vector3.h"
 #include "Engine/GameObject/GameObject.h"
 #include "Engine/GameObject/World.h"
-#include "Engine/Component/Collider/CollisionManager.h"
-#include "Engine/Component/Collider/SphereCollider.h"
-#include "Game/Actor/Camera.h"
-#include "Game/Common/CollisionLayer.h"
+#include "Engine/Physics/CollisionManager.h"
+#include "Engine/Physics/SphereCollider.h"
+#include "Game/Camera/Camera.h"
+#include "Game/Physics/CollisionLayer.h"
 #include "Game/Factory/CameraFactory.h"
 
 namespace

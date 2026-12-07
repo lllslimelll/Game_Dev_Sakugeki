@@ -3,9 +3,9 @@
 #include "Engine/Input/Input.h"
 #include "Engine/Resource/ResourceManager.h"
 #include "Engine/Scene/SceneManager.h"
-#include "Engine/Scene/ScreenManager.h"
+#include "Engine/Rendering/ScreenManager.h"
 #include "Engine/Audio/Audio.h"
-#include "Engine/Common/FpsController.h"
+#include "Engine/Core/FpsController.h"
 #include "Engine/Debug/DebugSystem.h"
 #include "Engine/Core/Application.h"
 
