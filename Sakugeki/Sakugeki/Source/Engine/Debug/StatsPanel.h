@@ -1,5 +1,5 @@
 #pragma once
-#include "DebugPanel.h"
+#include "Engine/Debug/DebugPanel.h"
 
 class FrameStats;
 struct DebugSetting;

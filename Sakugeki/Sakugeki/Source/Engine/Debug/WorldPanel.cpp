@@ -1,7 +1,7 @@
 #include <imgui/imgui.h>
-#include "DebugSetting.h"
-#include "DebugDraw3D.h"
-#include "WorldPanel.h"
+#include "Engine/Debug/DebugSetting.h"
+#include "Engine/Debug/DebugDraw3D.h"
+#include "Engine/Debug/WorldPanel.h"
 
 WorldPanel::WorldPanel(DebugSetting& setting, const LayerNames& layerNames)
 	:

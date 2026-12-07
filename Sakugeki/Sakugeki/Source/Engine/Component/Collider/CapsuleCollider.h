@@ -1,5 +1,5 @@
 #pragma once
-#include "../../../Engine/Component/Collider/Collider.h"
+#include "Engine/Component/Collider/Collider.h"
 
 class Transform;
 class MeshCollider;

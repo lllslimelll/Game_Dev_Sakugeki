@@ -1,8 +1,8 @@
 #pragma once
 #include <DxLib.h>
-#include "../../Engine/Math/Vector3.h"
-#include "../../Engine/Math/Matrix3D.h"
-#include "../../Engine/Math/Quaternion.h"
+#include "Engine/Math/Vector3.h"
+#include "Engine/Math/Matrix3D.h"
+#include "Engine/Math/Quaternion.h"
 
 
 /// <summary>

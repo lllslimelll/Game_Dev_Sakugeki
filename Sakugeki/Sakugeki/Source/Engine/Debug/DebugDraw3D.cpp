@@ -1,9 +1,9 @@
 #include <vector>
 #include <iterator>
 #include <DxLib.h>
-#include "DebugConfig.h"
-#include "DebugSetting.h"	
-#include "DebugDraw3D.h"
+#include "Engine/Debug/DebugConfig.h"
+#include "Engine/Debug/DebugSetting.h"	
+#include "Engine/Debug/DebugDraw3D.h"
 
 namespace
 {

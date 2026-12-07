@@ -1,6 +1,6 @@
-#include "../../Engine/Component/Collider/CollisionManager.h"
-#include "../../Engine/Debug/DebugSystem.h"
-#include "../../Game/Common/CollisionLayer.h"
+#include "Engine/Component/Collider/CollisionManager.h"
+#include "Engine/Debug/DebugSystem.h"
+#include "Game/Common/CollisionLayer.h"
 
 void CollisionLayer::SetupMatrix(CollisionManager& collisionMng)
 {

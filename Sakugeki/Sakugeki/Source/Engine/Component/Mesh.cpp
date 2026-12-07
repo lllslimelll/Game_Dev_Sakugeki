@@ -1,7 +1,7 @@
 #include <DxLib.h>
-#include "../Common/Transform.h"
-#include "../GameObject/GameObject.h"
-#include "Mesh.h"
+#include "Engine/Common/Transform.h"
+#include "Engine/GameObject/GameObject.h"
+#include "Engine/Component/Mesh.h"
 
 Mesh::Mesh(GameObject& gameObject, ResourceManager::SRC src)
 	:

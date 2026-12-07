@@ -1,9 +1,9 @@
 #include <DxLib.h>
-#include "../Common/Transform.h"
-#include "../../Engine/Component/Mesh.h"
-#include "../../Engine/Scene/SceneManager.h"
-#include "../GameObject/GameObject.h"
-#include "Animator.h"
+#include "Engine/Common/Transform.h"
+#include "Engine/Component/Mesh.h"
+#include "Engine/Scene/SceneManager.h"
+#include "Engine/GameObject/GameObject.h"
+#include "Engine/Component/Animator.h"
 
 Animator::Animator(GameObject& gameObject, const Mesh& mesh)
     :

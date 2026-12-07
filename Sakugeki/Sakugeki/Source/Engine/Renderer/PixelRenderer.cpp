@@ -1,5 +1,5 @@
-#include "../Core/Application.h"
-#include "PixelRenderer.h"
+#include "Engine/Core/Application.h"
+#include "Engine/Renderer/PixelRenderer.h"
 
 
 PixelRenderer::PixelRenderer(Material& material)

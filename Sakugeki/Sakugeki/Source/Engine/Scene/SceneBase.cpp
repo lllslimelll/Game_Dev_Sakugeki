@@ -1,7 +1,7 @@
-#include "../../Engine/Resource/ResourceManager.h"
-#include "../../Engine/Input/Input.h"
-#include "../../Engine/Scene/SceneManager.h"
-#include "SceneBase.h"
+#include "Engine/Resource/ResourceManager.h"
+#include "Engine/Input/Input.h"
+#include "Engine/Scene/SceneManager.h"
+#include "Engine/Scene/SceneBase.h"
 
 SceneBase::SceneBase(void)
 	: 

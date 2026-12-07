@@ -1,8 +1,8 @@
 #pragma once
 #include <vector>
 #include <string>
-#include "../../../Engine/Common/Transform.h"
-#include "Collider.h"
+#include "Engine/Common/Transform.h"
+#include "Engine/Component/Collider/Collider.h"
 
 class Mesh;
 

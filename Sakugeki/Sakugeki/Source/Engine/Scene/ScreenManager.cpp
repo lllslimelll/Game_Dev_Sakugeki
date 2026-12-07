@@ -1,6 +1,6 @@
 #include <DxLib.h>
-#include "../Core/Application.h"
-#include "ScreenManager.h"
+#include "Engine/Core/Application.h"
+#include "Engine/Scene/ScreenManager.h"
 
 ScreenManager* ScreenManager::instance_ = nullptr;
 

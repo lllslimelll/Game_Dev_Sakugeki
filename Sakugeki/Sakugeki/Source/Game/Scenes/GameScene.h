@@ -1,6 +1,6 @@
 #pragma once
 #include <memory>
-#include "../../Engine/Scene/SceneBase.h"
+#include "Engine/Scene/SceneBase.h"
 
 class World;
 class Camera;

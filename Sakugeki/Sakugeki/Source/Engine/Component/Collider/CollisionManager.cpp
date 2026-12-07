@@ -1,16 +1,16 @@
 #include <algorithm>
 #include <cassert>
-#include "../../Debug/DebugConfig.h"
-#include "../../Debug/DebugDraw3D.h"
-#include "Collider.h"
-#include "CapsuleCollider.h"
-#include "MeshCollider.h"
-#include "CircleBoundaryCollider.h"
-#include "SphereCollider.h"
-#include "ContactPoint.h"
-#include "RaycastHit.h"
-#include "NarrowPhase.h"
-#include "CollisionManager.h"
+#include "Engine/Debug/DebugConfig.h"
+#include "Engine/Debug/DebugDraw3D.h"
+#include "Engine/Component/Collider/Collider.h"
+#include "Engine/Component/Collider/CapsuleCollider.h"
+#include "Engine/Component/Collider/MeshCollider.h"
+#include "Engine/Component/Collider/CircleBoundaryCollider.h"
+#include "Engine/Component/Collider/SphereCollider.h"
+#include "Engine/Component/Collider/ContactPoint.h"
+#include "Engine/Component/Collider/RaycastHit.h"
+#include "Engine/Component/Collider/NarrowPhase.h"
+#include "Engine/Component/Collider/CollisionManager.h"
 
 namespace
 {

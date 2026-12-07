@@ -1,4 +1,4 @@
-#include "GameObject.h"
+#include "Engine/GameObject/GameObject.h"
 
 GameObject::GameObject()
 	: 

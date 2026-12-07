@@ -1,7 +1,7 @@
 #pragma once
 #include <DxLib.h>
-#include "../../../Engine/Math/Vector3.h"
-#include "Collider.h"
+#include "Engine/Math/Vector3.h"
+#include "Engine/Component/Collider/Collider.h"
 
 class Transform;
 

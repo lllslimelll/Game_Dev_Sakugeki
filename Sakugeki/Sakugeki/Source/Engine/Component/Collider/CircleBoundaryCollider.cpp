@@ -1,7 +1,7 @@
 #include <numbers>
 #include <cmath>
-#include "../../../Engine/Debug/DebugDraw3D.h"
-#include "CircleBoundaryCollider.h"
+#include "Engine/Debug/DebugDraw3D.h"
+#include "Engine/Component/Collider/CircleBoundaryCollider.h"
 
 namespace
 {

@@ -1,8 +1,8 @@
 #include <DxLib.h>
-#include "../../../Engine/Common/Transform.h"
-#include "../../../Engine/Debug/DebugDraw3D.h"
-#include "MeshCollider.h"
-#include "CapsuleCollider.h"
+#include "Engine/Common/Transform.h"
+#include "Engine/Debug/DebugDraw3D.h"
+#include "Engine/Component/Collider/MeshCollider.h"
+#include "Engine/Component/Collider/CapsuleCollider.h"
 
 CapsuleCollider::CapsuleCollider(
     GameObject& gameObject, CollisionManager& collisionMng, int layer,

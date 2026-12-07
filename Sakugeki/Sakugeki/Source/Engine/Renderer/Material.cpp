@@ -1,5 +1,5 @@
-#include "../Resource/ResourceManager.h"
-#include "Material.h"
+#include "Engine/Resource/ResourceManager.h"
+#include "Engine/Renderer/Material.h"
 
 Material::Material(ResourceManager::SRC vertexShader, int constBufFloat4SizeVS,
 					ResourceManager::SRC pixelShader, int constBufFloat4SizePS)

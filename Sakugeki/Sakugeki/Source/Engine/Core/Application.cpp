@@ -1,13 +1,13 @@
 #include <DxLib.h>
 #include <EffekseerForDXLib.h>
-#include "../Input/Input.h"
-#include "../Resource/ResourceManager.h"
-#include "../Scene/SceneManager.h"
-#include "../Scene/ScreenManager.h"
-#include "../Audio/Audio.h"
-#include "../Common/FpsController.h"
-#include "../Debug/DebugSystem.h"
-#include "Application.h"
+#include "Engine/Input/Input.h"
+#include "Engine/Resource/ResourceManager.h"
+#include "Engine/Scene/SceneManager.h"
+#include "Engine/Scene/ScreenManager.h"
+#include "Engine/Audio/Audio.h"
+#include "Engine/Common/FpsController.h"
+#include "Engine/Debug/DebugSystem.h"
+#include "Engine/Core/Application.h"
 
 Application* Application::instance_ = nullptr;
 

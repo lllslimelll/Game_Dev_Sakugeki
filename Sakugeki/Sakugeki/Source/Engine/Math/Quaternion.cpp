@@ -1,7 +1,7 @@
 #include <cmath>
 #include <algorithm>
-#include "UtilityMath.h"
-#include "Quaternion.h"
+#include "Engine/Math/UtilityMath.h"
+#include "Engine/Math/Quaternion.h"
 
 Quaternion::Quaternion(void)
 	:

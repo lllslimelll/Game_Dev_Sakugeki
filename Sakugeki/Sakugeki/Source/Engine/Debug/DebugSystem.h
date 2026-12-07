@@ -3,10 +3,10 @@
 #include <memory>
 #include <vector>
 #include <string>
-#include "DebugSetting.h"
-#include "DebugPanel.h"
-#include "WorldPanel.h"
-#include "FrameStats.h"
+#include "Engine/Debug/DebugSetting.h"
+#include "Engine/Debug/DebugPanel.h"
+#include "Engine/Debug/WorldPanel.h"
+#include "Engine/Debug/FrameStats.h"
 
 class DebugGui;
 

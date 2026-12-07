@@ -1,4 +1,4 @@
-#include "ModelRenderer.h"
+#include "Engine/Renderer/ModelRenderer.h"
 
 ModelRenderer::ModelRenderer(Material& material)
 	:

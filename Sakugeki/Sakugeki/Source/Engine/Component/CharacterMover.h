@@ -1,6 +1,6 @@
 #pragma once
-#include "../Math/Vector3.h"
-#include "Component.h"
+#include "Engine/Math/Vector3.h"
+#include "Engine/Component/Component.h"
 
 class CharacterController;
 

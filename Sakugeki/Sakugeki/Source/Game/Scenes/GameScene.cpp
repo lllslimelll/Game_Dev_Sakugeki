@@ -1,16 +1,16 @@
 #include <DxLib.h>
-#include "../../Engine/Input/Input.h"
-#include "../../Engine/Scene/SceneManager.h"
-#include "../../Engine/Core/Application.h"
-#include "../../Engine/Debug/DebugSystem.h"
-#include "../../Engine/GameObject/World.h"
-#include "../../Engine/GameObject/GameObject.h"
-#include "../../Game/Factory/CharacterFactory.h"
-#include "../Actor/Camera.h"
-#include "../Factory/StageFactory.h"
-#include "../Factory/CameraFactory.h" 
-#include "../Common/CollisionLayer.h"
-#include "GameScene.h"
+#include "Engine/Input/Input.h"
+#include "Engine/Scene/SceneManager.h"
+#include "Engine/Core/Application.h"
+#include "Engine/Debug/DebugSystem.h"
+#include "Engine/GameObject/World.h"
+#include "Engine/GameObject/GameObject.h"
+#include "Game/Factory/CharacterFactory.h"
+#include "Game/Actor/Camera.h"
+#include "Game/Factory/StageFactory.h"
+#include "Game/Factory/CameraFactory.h" 
+#include "Game/Common/CollisionLayer.h"
+#include "Game/Scenes/GameScene.h"
 
 GameScene::GameScene(void)
 	:

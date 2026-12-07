@@ -1,7 +1,7 @@
 #include <array>
 #include <algorithm>
-#include "../Core/Application.h"
-#include "Input.h"
+#include "Engine/Core/Application.h"
+#include "Engine/Input/Input.h"
 
 Input* Input::instance_ = nullptr;
 

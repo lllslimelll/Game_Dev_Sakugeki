@@ -1,7 +1,7 @@
 #pragma once
 #include <DxLib.h>
-#include "../Math/Vector2.h"
-#include "Material.h"
+#include "Engine/Math/Vector2.h"
+#include "Engine/Renderer/Material.h"
 
 class ModelRenderer
 {

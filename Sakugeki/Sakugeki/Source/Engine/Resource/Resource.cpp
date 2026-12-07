@@ -1,6 +1,6 @@
 #include <DxLib.h>
 #include <EffekseerForDXLib.h>
-#include "Resource.h"
+#include "Engine/Resource/Resource.h"
 
 Resource::Resource(void)
 	:

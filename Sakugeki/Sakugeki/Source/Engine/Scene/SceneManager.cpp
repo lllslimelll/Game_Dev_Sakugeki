@@ -1,15 +1,15 @@
 #include <chrono>
 #include <DxLib.h>
 #include <EffekseerForDXLib.h>
-#include "../../Engine/Scene/SceneBase.h"
-#include "../../Engine/Scene/AsyncLoadingScreen.h"
-#include "../Common/Fader.h"
-#include "../Resource/ResourceManager.h"
-#include "../Audio/Audio.h"
-#include "../Scene/ScreenManager.h"
-#include "../Core/Application.h"
-#include "../Debug/DebugSystem.h"
-#include "SceneManager.h"
+#include "Engine/Scene/SceneBase.h"
+#include "Engine/Scene/AsyncLoadingScreen.h"
+#include "Engine/Common/Fader.h"
+#include "Engine/Resource/ResourceManager.h"
+#include "Engine/Audio/Audio.h"
+#include "Engine/Scene/ScreenManager.h"
+#include "Engine/Core/Application.h"
+#include "Engine/Debug/DebugSystem.h"
+#include "Engine/Scene/SceneManager.h"
 
 SceneManager* SceneManager::instance_ = nullptr;
 

@@ -1,6 +1,6 @@
-#include "../../../Engine/Component/Mesh.h"
-#include "../../../Engine/Debug/DebugDraw3D.h"
-#include "MeshCollider.h"
+#include "Engine/Component/Mesh.h"
+#include "Engine/Debug/DebugDraw3D.h"
+#include "Engine/Component/Collider/MeshCollider.h"
 
 MeshCollider::MeshCollider(GameObject& gameObject, const Mesh& mesh, CollisionManager& collisionMng, int layer)
 	:

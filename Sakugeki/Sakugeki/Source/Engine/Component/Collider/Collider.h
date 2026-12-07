@@ -1,6 +1,6 @@
 #pragma once
-#include "../../../Engine/Math/Vector3.h"
-#include "../../../Engine/Component/Component.h"
+#include "Engine/Math/Vector3.h"
+#include "Engine/Component/Component.h"
 
 class Transform;
 class CollisionManager;

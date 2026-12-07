@@ -1,8 +1,8 @@
 #include <cstdio>
 #include <imgui/imgui.h>
-#include "DebugSetting.h"
-#include "FrameStats.h"
-#include "StatsPanel.h"
+#include "Engine/Debug/DebugSetting.h"
+#include "Engine/Debug/FrameStats.h"
+#include "Engine/Debug/StatsPanel.h"
 
 namespace
 {

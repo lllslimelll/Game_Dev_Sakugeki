@@ -1,5 +1,5 @@
-#include "../Core/Application.h"
-#include "FpsController.h"
+#include "Engine/Core/Application.h"
+#include "Engine/Common/FpsController.h"
 
 FpsController::FpsController(int fixedFps)
     :

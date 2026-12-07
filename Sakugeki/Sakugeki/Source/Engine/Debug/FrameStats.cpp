@@ -1,5 +1,5 @@
 #include <algorithm>
-#include "FrameStats.h"
+#include "Engine/Debug/FrameStats.h"
 
 FrameStats::FrameStats(void)
 	:

@@ -1,9 +1,9 @@
-#include "../Common/Transform.h"
-#include "../GameObject/GameObject.h"
-#include "../../Engine/Component/Mesh.h"
-#include "../Renderer/Material.h"
-#include "../Renderer/ModelRenderer.h"
-#include "MeshRenderer.h"
+#include "Engine/Common/Transform.h"
+#include "Engine/GameObject/GameObject.h"
+#include "Engine/Component/Mesh.h"
+#include "Engine/Renderer/Material.h"
+#include "Engine/Renderer/ModelRenderer.h"
+#include "Engine/Component/MeshRenderer.h"
 
 MeshRenderer::MeshRenderer(GameObject& gameObject, const Mesh& mesh,
 	ResourceManager::SRC vertexShader, ResourceManager::SRC pixelShader)

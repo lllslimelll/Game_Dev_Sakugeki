@@ -1,12 +1,12 @@
 #include <memory>
-#include "../../Engine/Math/Vector3.h"
-#include "../../Engine/GameObject/GameObject.h"
-#include "../../Engine/GameObject/World.h"
-#include "../../Engine/Component/Collider/CollisionManager.h"
-#include "../../Engine/Component/Collider/SphereCollider.h"
-#include "../Actor/Camera.h"
-#include "../Common/CollisionLayer.h"
-#include "CameraFactory.h"
+#include "Engine/Math/Vector3.h"
+#include "Engine/GameObject/GameObject.h"
+#include "Engine/GameObject/World.h"
+#include "Engine/Component/Collider/CollisionManager.h"
+#include "Engine/Component/Collider/SphereCollider.h"
+#include "Game/Actor/Camera.h"
+#include "Game/Common/CollisionLayer.h"
+#include "Game/Factory/CameraFactory.h"
 
 namespace
 {

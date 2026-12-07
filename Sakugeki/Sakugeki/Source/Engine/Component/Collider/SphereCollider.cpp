@@ -1,7 +1,7 @@
-#include "../../../Engine/Common/Transform.h"
-#include "../../../Engine/Debug/DebugDraw3D.h"
-#include "../../../Engine/Component/Collider/SphereCollider.h"
-#include "../../../Engine/Component/Collider/CollisionManager.h"
+#include "Engine/Common/Transform.h"
+#include "Engine/Debug/DebugDraw3D.h"
+#include "Engine/Component/Collider/SphereCollider.h"
+#include "Engine/Component/Collider/CollisionManager.h"
 
 SphereCollider::SphereCollider(
 	GameObject& gameObject, CollisionManager& collisionMng, int layer,

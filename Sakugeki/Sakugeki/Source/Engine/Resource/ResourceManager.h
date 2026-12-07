@@ -1,7 +1,7 @@
 #pragma once
 #include <map>
 #include <string>
-#include "Resource.h"
+#include "Engine/Resource/Resource.h"
 
 class ResourceManager
 {

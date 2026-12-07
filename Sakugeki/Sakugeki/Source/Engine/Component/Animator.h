@@ -1,8 +1,8 @@
 #pragma once
 #include <string>
 #include <map>
-#include "Component.h"
-#include "../Resource/ResourceManager.h"  
+#include "Engine/Component/Component.h"
+#include "Engine/Resource/ResourceManager.h"  
 
 class Mesh;
 

@@ -1,7 +1,7 @@
 #pragma once
 #include <DxLib.h>
-#include "../../../Engine/Common/Transform.h"
-#include "../../../Engine/Component/Collider/Collider.h"
+#include "Engine/Common/Transform.h"
+#include "Engine/Component/Collider/Collider.h"
 
 // 円周の境界コライダ
 class CircleBoundaryCollider : public Collider

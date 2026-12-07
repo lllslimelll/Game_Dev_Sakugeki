@@ -1,7 +1,7 @@
-#include "Audio.h"
-#include "../Input/Input.h"
-#include "../Resource/ResourceManager.h"
-#include "../Resource/ResourcePath.h"
+#include "Engine/Audio/Audio.h"
+#include "Engine/Input/Input.h"
+#include "Engine/Resource/ResourceManager.h"
+#include "Engine/Resource/ResourcePath.h"
 #include "DxLib.h"
 
 // グローバル領域で変数を初期化

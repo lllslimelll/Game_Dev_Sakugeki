@@ -1,12 +1,12 @@
 #include <memory>
-#include "../../Engine/Resource/ResourceManager.h"
-#include "../../Engine/GameObject/GameObject.h"
-#include "../../Engine/GameObject/World.h"
-#include "../../Engine/Component/Mesh.h"
-#include "../../Engine/Component/MeshRenderer.h"
-#include "../../Engine/Component/Collider/MeshCollider.h"
-#include "../Common/CollisionLayer.h"
-#include "StageFactory.h"
+#include "Engine/Resource/ResourceManager.h"
+#include "Engine/GameObject/GameObject.h"
+#include "Engine/GameObject/World.h"
+#include "Engine/Component/Mesh.h"
+#include "Engine/Component/MeshRenderer.h"
+#include "Engine/Component/Collider/MeshCollider.h"
+#include "Game/Common/CollisionLayer.h"
+#include "Game/Factory/StageFactory.h"
 
 using SRC = ResourceManager::SRC;
 

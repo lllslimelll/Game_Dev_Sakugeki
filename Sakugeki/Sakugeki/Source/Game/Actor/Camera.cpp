@@ -1,18 +1,18 @@
 #include <algorithm>
 #include <DxLib.h>
 #include <EffekseerForDXLib.h>
-#include "../../Engine/Input/Input.h"
-#include "../../Engine/Scene/SceneManager.h"
-#include "../../Engine/Common/Transform.h"
-#include "../../Engine/Math/UtilityMath.h"
-#include "../../Engine/GameObject/GameObject.h"
-#include "../../Engine/Component/Collider/SphereCollider.h"
-#include "../../Engine/Component/Collider/CollisionManager.h"
-#include "../../Engine/Component/Collider/ContactPoint.h"
-#include "../../Engine/Component/Collider/RaycastHit.h"
-#include "../../Engine/Core/Application.h"
-#include "../../Engine/Debug/DebugSystem.h"
-#include "Camera.h"
+#include "Engine/Input/Input.h"
+#include "Engine/Scene/SceneManager.h"
+#include "Engine/Common/Transform.h"
+#include "Engine/Math/UtilityMath.h"
+#include "Engine/GameObject/GameObject.h"
+#include "Engine/Component/Collider/SphereCollider.h"
+#include "Engine/Component/Collider/CollisionManager.h"
+#include "Engine/Component/Collider/ContactPoint.h"
+#include "Engine/Component/Collider/RaycastHit.h"
+#include "Engine/Core/Application.h"
+#include "Engine/Debug/DebugSystem.h"
+#include "Game/Actor/Camera.h"
 
 Camera::Camera(GameObject& gameObject, const CollisionManager& collisionMng, const SphereCollider& sphereCollider)
 	:

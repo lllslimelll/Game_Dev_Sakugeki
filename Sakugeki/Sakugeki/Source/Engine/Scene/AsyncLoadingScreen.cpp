@@ -1,8 +1,8 @@
 #include <algorithm>
 #include <DxLib.h>
-#include "../../Engine/Scene/SceneBase.h"
-#include "../../Engine/Scene/Loading.h"
-#include "../../Engine/Scene/AsyncLoadingScreen.h"
+#include "Engine/Scene/SceneBase.h"
+#include "Engine/Scene/Loading.h"
+#include "Engine/Scene/AsyncLoadingScreen.h"
 
 namespace
 {

@@ -1,8 +1,8 @@
 #include <cassert>
 #include <DxLib.h>
-#include "ResourcePath.h"
-#include "Resource.h"
-#include "ResourceManager.h"
+#include "Engine/Resource/ResourcePath.h"
+#include "Engine/Resource/Resource.h"
+#include "Engine/Resource/ResourceManager.h"
 
 ResourceManager* ResourceManager::instance_ = nullptr;
 

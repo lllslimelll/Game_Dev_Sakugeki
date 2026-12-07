@@ -1,11 +1,11 @@
 #include <imgui/imgui.h>
 #include <DxLib.h>
-#include "DebugConfig.h"
-#include "DebugGui.h"
-#include "StatsPanel.h"
-#include "../Math/Vector3.h"
-#include "DebugDraw3D.h"
-#include "DebugSystem.h"
+#include "Engine/Debug/DebugConfig.h"
+#include "Engine/Debug/DebugGui.h"
+#include "Engine/Debug/StatsPanel.h"
+#include "Engine/Math/Vector3.h"
+#include "Engine/Debug/DebugDraw3D.h"
+#include "Engine/Debug/DebugSystem.h"
 
 namespace
 {

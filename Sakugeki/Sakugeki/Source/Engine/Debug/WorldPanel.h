@@ -1,7 +1,7 @@
 #pragma once
 #include <array>
 #include <string>
-#include "DebugPanel.h"
+#include "Engine/Debug/DebugPanel.h"
 
 struct DebugSetting;
 

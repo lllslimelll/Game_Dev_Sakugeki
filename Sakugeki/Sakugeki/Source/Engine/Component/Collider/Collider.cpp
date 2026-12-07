@@ -1,8 +1,8 @@
 #include <cassert>
-#include "../../../Engine/Common/Transform.h"
-#include "../../../Engine/GameObject/GameObject.h"
-#include "../../../Engine/Component/Collider/CollisionManager.h"
-#include "../../../Engine/Component/Collider/Collider.h"
+#include "Engine/Common/Transform.h"
+#include "Engine/GameObject/GameObject.h"
+#include "Engine/Component/Collider/CollisionManager.h"
+#include "Engine/Component/Collider/Collider.h"
 
 
 Collider::Collider(GameObject& gameObject, CollisionManager& collisionMng,

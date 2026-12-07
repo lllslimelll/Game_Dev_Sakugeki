@@ -1,6 +1,6 @@
 #include <DxLib.h>
-#include "../Core/Application.h"
-#include "Fader.h"
+#include "Engine/Core/Application.h"
+#include "Engine/Common/Fader.h"
 
 Fader::Fader(void)
 	:

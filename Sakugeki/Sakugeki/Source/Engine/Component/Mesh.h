@@ -1,6 +1,6 @@
 #pragma once
-#include "../Resource/ResourceManager.h"
-#include "Component.h"
+#include "Engine/Resource/ResourceManager.h"
+#include "Engine/Component/Component.h"
 
 // メッシュを担当するコンポーネント
 // モデルを持ち、持ち主の Transform をモデルに反映する

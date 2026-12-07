@@ -1,11 +1,11 @@
 #include <algorithm>
 #include <cassert>
-#include "../../Engine/Common/Transform.h"
-#include "../../Engine/Math/Quaternion.h"
-#include "../../Engine/Scene/SceneManager.h"
-#include "../../Engine/GameObject/GameObject.h"
-#include "../../Engine/Component/CharacterController.h"
-#include "../../Engine/Component/CharacterMover.h"
+#include "Engine/Common/Transform.h"
+#include "Engine/Math/Quaternion.h"
+#include "Engine/Scene/SceneManager.h"
+#include "Engine/GameObject/GameObject.h"
+#include "Engine/Component/CharacterController.h"
+#include "Engine/Component/CharacterMover.h"
 
 CharacterMover::CharacterMover(GameObject& gameObject)
 	:

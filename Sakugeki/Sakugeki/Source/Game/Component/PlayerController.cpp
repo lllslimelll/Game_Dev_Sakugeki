@@ -1,12 +1,12 @@
-#include "../../Engine/Input/Input.h"
-#include "../../Engine/Math/Vector2.h"
-#include "../../Engine/Math/Vector3.h"
-#include "../../Engine/Math/Quaternion.h"
-#include "../../Engine/GameObject/GameObject.h"
-#include "../../Engine/Component/CharacterMover.h"
-#include "../../Engine/Component/Animator.h"
-#include "../Actor/Camera.h" 
-#include "../../Game/Component/PlayerController.h"
+#include "Engine/Input/Input.h"
+#include "Engine/Math/Vector2.h"
+#include "Engine/Math/Vector3.h"
+#include "Engine/Math/Quaternion.h"
+#include "Engine/GameObject/GameObject.h"
+#include "Engine/Component/CharacterMover.h"
+#include "Engine/Component/Animator.h"
+#include "Game/Actor/Camera.h" 
+#include "Game/Component/PlayerController.h"
 
 PlayerController::PlayerController(GameObject& gameObject, const Camera& camera)
 	:
