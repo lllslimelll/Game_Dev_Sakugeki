@@ -1,4 +1,4 @@
-#include <memory>
+﻿#include <memory>
 #include "Engine/Resource/ResourceManager.h"
 #include "Engine/GameObject/GameObject.h"
 #include "Engine/GameObject/World.h"
@@ -12,7 +12,7 @@ using SRC = ResourceManager::SRC;
 
 GameObject& StageFactory::CreateGround(World& world)
 {
-	GameObject& object = world.AddObject(std::make_unique<GameObject>());
+	GameObject& object = world.CreateObject();
 
 	auto* mesh = object.AddComponent<Mesh>(SRC::STAGE_GROUND);
 	object.AddComponent<MeshCollider>(*mesh, world.GetCollisionManager(), CollisionLayer::GROUND);
@@ -23,7 +23,7 @@ GameObject& StageFactory::CreateGround(World& world)
 
 GameObject& StageFactory::CreateTree(World& world)
 {
-	GameObject& object = world.AddObject(std::make_unique<GameObject>());
+	GameObject& object = world.CreateObject();
 
 	auto* mesh = object.AddComponent<Mesh>(SRC::STAGE_TREE);
 	object.AddComponent<MeshCollider>(*mesh, world.GetCollisionManager(), CollisionLayer::TREE);

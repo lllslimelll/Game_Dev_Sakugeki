@@ -1,4 +1,4 @@
-#include <memory>
+﻿#include <memory>
 #include "Engine/Resource/ResourceManager.h"
 #include "Engine/GameObject/Transform.h"
 #include "Engine/Math/Vector3.h"
@@ -44,7 +44,7 @@ GameObject& CharacterFactory::CreatePlayer(World& world, const Camera& camera)
 
 	CollisionManager& collisionMng = world.GetCollisionManager();
 
-	GameObject& object = world.AddObject(std::make_unique<GameObject>());
+	GameObject& object = world.CreateObject();
 
 	// 大きさと向き
 	Transform& transform = object.GetTransform();

@@ -1,7 +1,8 @@
-#include "Engine/GameObject/GameObject.h"
+﻿#include "Engine/GameObject/GameObject.h"
 
-GameObject::GameObject()
-	: 
+GameObject::GameObject(World& world)
+	:
+	world_(world),
 	transform_()
 {
 }
@@ -78,4 +79,9 @@ const Transform& GameObject::GetTransform() const
 Transform& GameObject::GetTransform()
 {
 	return transform_;
+}
+
+World& GameObject::GetWorld(void)
+{
+	return world_;
 }

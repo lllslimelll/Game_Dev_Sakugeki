@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include <vector>
 #include <memory>
 #include <type_traits>
@@ -6,13 +6,15 @@
 #include "Engine/GameObject/Transform.h"
 #include "Engine/GameObject/Component.h"
 
+class World;
+
 class GameObject final
 {
 
 public:
 
 	// コンストラクタ
-	GameObject();
+	explicit GameObject(World& world);
 
 	// デストラクタ
 	~GameObject();
@@ -65,8 +67,14 @@ public:
 	// 大きさ、回転、座標等の取得
 	const Transform& GetTransform() const;
 	Transform& GetTransform();
+	// 属している World
+
+	World& GetWorld(void);
 
 private:
+
+	// 属している World
+	World& world_;
 
 	// 大きさ、回転、座標
 	Transform transform_;

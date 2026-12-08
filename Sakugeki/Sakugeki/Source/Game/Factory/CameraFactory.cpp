@@ -1,4 +1,4 @@
-#include <memory>
+﻿#include <memory>
 #include "Engine/Math/Vector3.h"
 #include "Engine/GameObject/GameObject.h"
 #include "Engine/GameObject/World.h"
@@ -18,7 +18,7 @@ Camera& CameraFactory::CreateMainCamera(World& world)
 {
 	CollisionManager& collisionMng = world.GetCollisionManager();
 
-	GameObject& object = world.AddObject(std::make_unique<GameObject>());
+	GameObject& object = world.CreateObject();
 
 	auto* collider = object.AddComponent<SphereCollider>(
 		collisionMng, CollisionLayer::CAMERA, Vector3::ZERO, COL_RADIUS);
