@@ -1,44 +1,44 @@
-#pragma once
+ï»¿#pragma once
 #include "Engine/Resource/ResourceManager.h"
-#include "Engine/GameObject/Component.h"
+#include "Engine/Scene/Component.h"
 
-// ƒƒbƒVƒ…‚ğ’S“–‚·‚éƒRƒ“ƒ|[ƒlƒ“ƒg
-// ƒ‚ƒfƒ‹‚ğ‚¿A‚¿å‚Ì Transform ‚ğƒ‚ƒfƒ‹‚É”½‰f‚·‚é
+// ãƒ¡ãƒƒã‚·ãƒ¥ã‚’æ‹…å½“ã™ã‚‹ã‚³ãƒ³ãƒãƒ¼ãƒãƒ³ãƒˆ
+// ãƒ¢ãƒ‡ãƒ«ã‚’æŒã¡ã€æŒã¡ä¸»ã® Transform ã‚’ãƒ¢ãƒ‡ãƒ«ã«åæ˜ ã™ã‚‹
 class Mesh : public Component
 {
 public:
 
-	// ƒRƒ“ƒXƒgƒ‰ƒNƒ^
-	// gameObject : ‚¿å‚Ì GameObject
-	// src        : g‚¤ƒ‚ƒfƒ‹
+	// ã‚³ãƒ³ã‚¹ãƒˆãƒ©ã‚¯ã‚¿
+	// gameObject : æŒã¡ä¸»ã® GameObject
+	// src        : ä½¿ã†ãƒ¢ãƒ‡ãƒ«
 	Mesh(GameObject& gameObject, ResourceManager::SRC src);
 
-	// ƒfƒXƒgƒ‰ƒNƒ^
+	// ãƒ‡ã‚¹ãƒˆãƒ©ã‚¯ã‚¿
 	~Mesh(void) override;
 
-	// ƒ[ƒh
+	// ãƒ­ãƒ¼ãƒ‰
 	void Load(void) override;
 
-	// ‰Šú‰»
+	// åˆæœŸåŒ–
 	void Init(void) override;
 
-	// XVi‚»‚Ì“_‚ÌˆÊ’u‚ğƒ‚ƒfƒ‹‚É”½‰f‚·‚éj
+	// æ›´æ–°ï¼ˆãã®æ™‚ç‚¹ã®ä½ç½®ã‚’ãƒ¢ãƒ‡ãƒ«ã«åæ˜ ã™ã‚‹ï¼‰
 	void Update(void) override;
 
-	// ƒ‚ƒfƒ‹‚Ìƒnƒ“ƒhƒ‹
+	// ãƒ¢ãƒ‡ãƒ«ã®ãƒãƒ³ãƒ‰ãƒ«
 	int GetHandle(void) const;
 
-	// ƒ‚ƒfƒ‹‚ğ‚Á‚Ä‚¢‚é‚©
+	// ãƒ¢ãƒ‡ãƒ«ã‚’æŒã£ã¦ã„ã‚‹ã‹
 	bool HasHandle(void) const;
 
 private:
 
-	// g‚¤ƒ‚ƒfƒ‹
+	// ä½¿ã†ãƒ¢ãƒ‡ãƒ«
 	ResourceManager::SRC src_;
 
-	// ƒ‚ƒfƒ‹‚Ìƒnƒ“ƒhƒ‹
+	// ãƒ¢ãƒ‡ãƒ«ã®ãƒãƒ³ãƒ‰ãƒ«
 	int handle_;
 
-	// ‚¿å‚Ì Transform ‚ğƒ‚ƒfƒ‹‚É”½‰f‚·‚é
+	// æŒã¡ä¸»ã® Transform ã‚’ãƒ¢ãƒ‡ãƒ«ã«åæ˜ ã™ã‚‹
 	void ApplyTransform(void);
 };

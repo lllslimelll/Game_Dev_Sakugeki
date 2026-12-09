@@ -1,7 +1,7 @@
 ﻿#include <memory>
 #include "Engine/Math/Vector3.h"
-#include "Engine/GameObject/GameObject.h"
-#include "Engine/GameObject/World.h"
+#include "Engine/Scene/GameObject.h"
+#include "Engine/Scene/World.h"
 #include "Engine/Physics/CollisionManager.h"
 #include "Engine/Physics/SphereCollider.h"
 #include "Game/Camera/Camera.h"

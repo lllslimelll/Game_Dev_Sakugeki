@@ -1,7 +1,7 @@
-#pragma once
+﻿#pragma once
 #include <memory>
 #include "Engine/Resource/ResourceManager.h"
-#include "Engine/GameObject/Component.h"
+#include "Engine/Scene/Component.h"
 
 class Mesh;
 class Material;

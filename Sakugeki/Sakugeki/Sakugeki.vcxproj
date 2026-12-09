@@ -163,12 +163,12 @@
     <ClCompile Include="Source\Engine\Debug\FrameStats.cpp" />
     <ClCompile Include="Source\Engine\Rendering\Mesh.cpp" />
     <ClCompile Include="Source\Game\Physics\CollisionLayer.cpp" />
-    <ClCompile Include="Source\Game\Scenes\FirstScene.cpp" />
+    <ClCompile Include="Source\Game\Scene\FirstScene.cpp" />
     <ClCompile Include="Source\Engine\Gameplay\CharacterController.cpp" />
     <ClCompile Include="Source\Engine\Physics\NarrowPhase.cpp" />
     <ClCompile Include="Source\Engine\Physics\CollisionManager.cpp" />
     <ClCompile Include="Source\Engine\Rendering\MeshRenderer.cpp" />
-    <ClCompile Include="Source\Engine\GameObject\Component.cpp" />
+    <ClCompile Include="Source\Engine\Scene\Component.cpp" />
     <ClCompile Include="Source\Game\Player\PlayerController.cpp" />
     <ClCompile Include="Source\Engine\Gameplay\CharacterMover.cpp" />
     <ClCompile Include="Source\Engine\Math\Matrix3D.cpp" />
@@ -188,15 +188,15 @@
     <ClCompile Include="Source\Engine\Resource\ResourceManager.cpp" />
     <ClCompile Include="Source\Engine\Scene\SceneManager.cpp" />
     <ClCompile Include="Source\Engine\Rendering\ScreenManager.cpp" />
-    <ClCompile Include="Source\Engine\GameObject\GameObject.cpp" />
+    <ClCompile Include="Source\Engine\Scene\GameObject.cpp" />
     <ClCompile Include="Source\Game\Camera\Camera.cpp" />
     <ClCompile Include="Source\Engine\Physics\Collider.cpp" />
     <ClCompile Include="Source\Engine\Physics\CapsuleCollider.cpp" />
     <ClCompile Include="Source\Engine\Physics\MeshCollider.cpp" />
     <ClCompile Include="Source\Engine\Physics\SphereCollider.cpp" />
     <ClCompile Include="Source\Engine\Animation\Animator.cpp" />
-    <ClCompile Include="Source\Engine\GameObject\Transform.cpp" />
-    <ClCompile Include="Source\Game\Scenes\GameScene.cpp" />
+    <ClCompile Include="Source\Engine\Scene\Transform.cpp" />
+    <ClCompile Include="Source\Game\Scene\GameScene.cpp" />
     <ClCompile Include="Source\Engine\Scene\SceneBase.cpp" />
     <ClCompile Include="Source\Engine\Core\main.cpp" />
     <ClCompile Include="Source\Engine\Scene\Loading.cpp" />
@@ -212,7 +212,7 @@
     <ClCompile Include="ThirdParty\imgui\imgui_tables.cpp" />
     <ClCompile Include="ThirdParty\imgui\imgui_widgets.cpp" />
     <ClCompile Include="Source\Engine\Debug\WorldPanel.cpp" />
-    <ClCompile Include="Source\Engine\GameObject\World.cpp" />
+    <ClCompile Include="Source\Engine\Scene\World.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Source\Game\Factory\CharacterFactory.h" />
@@ -232,7 +232,7 @@
     <ClInclude Include="Source\Engine\Physics\NarrowPhase.h" />
     <ClInclude Include="Source\Engine\Physics\CollisionManager.h" />
     <ClInclude Include="Source\Engine\Rendering\MeshRenderer.h" />
-    <ClInclude Include="Source\Engine\GameObject\Component.h" />
+    <ClInclude Include="Source\Engine\Scene\Component.h" />
     <ClInclude Include="Source\Game\Player\PlayerController.h" />
     <ClInclude Include="Source\Engine\Gameplay\CharacterMover.h" />
     <ClInclude Include="Source\Engine\Math\Matrix3D.h" />
@@ -253,15 +253,15 @@
     <ClInclude Include="Source\Engine\Resource\ResourcePath.h" />
     <ClInclude Include="Source\Engine\Scene\SceneManager.h" />
     <ClInclude Include="Source\Engine\Rendering\ScreenManager.h" />
-    <ClInclude Include="Source\Engine\GameObject\GameObject.h" />
+    <ClInclude Include="Source\Engine\Scene\GameObject.h" />
     <ClInclude Include="Source\Game\Camera\Camera.h" />
     <ClInclude Include="Source\Engine\Physics\Collider.h" />
     <ClInclude Include="Source\Engine\Physics\CapsuleCollider.h" />
     <ClInclude Include="Source\Engine\Physics\MeshCollider.h" />
     <ClInclude Include="Source\Engine\Physics\SphereCollider.h" />
     <ClInclude Include="Source\Engine\Animation\Animator.h" />
-    <ClInclude Include="Source\Engine\GameObject\Transform.h" />
-    <ClInclude Include="Source\Game\Scenes\GameScene.h" />
+    <ClInclude Include="Source\Engine\Scene\Transform.h" />
+    <ClInclude Include="Source\Game\Scene\GameScene.h" />
     <ClInclude Include="Source\Engine\Scene\SceneBase.h" />
     <ClInclude Include="Source\Engine\Scene\Loading.h" />
     <ClInclude Include="Source\Engine\Math\Vector3.h" />
@@ -277,7 +277,7 @@
     <ClInclude Include="ThirdParty\imgui\imstb_textedit.h" />
     <ClInclude Include="ThirdParty\imgui\imstb_truetype.h" />
     <ClInclude Include="Source\Engine\Debug\WorldPanel.h" />
-    <ClInclude Include="Source\Engine\GameObject\World.h" />
+    <ClInclude Include="Source\Engine\Scene\World.h" />
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="Source\Game\Shader\Model\Stage\GroundPS.hlsl">

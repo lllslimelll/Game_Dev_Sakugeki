@@ -1,9 +1,9 @@
-#pragma once
+﻿#pragma once
 #include <DxLib.h>
 #include "Engine/Math/Vector2.h"
 #include "Engine/Math/Vector3.h"
 #include "Engine/Math/Quaternion.h"
-#include "Engine/GameObject/Component.h"
+#include "Engine/Scene/Component.h"
 
 class Transform;
 class SphereCollider;

@@ -141,16 +141,16 @@
     <ClCompile Include="Source\Engine\Debug\WorldPanel.cpp">
       <Filter>Source\Engine\Debug</Filter>
     </ClCompile>
-    <ClCompile Include="Source\Engine\GameObject\Component.cpp">
+    <ClCompile Include="Source\Engine\Scene\Component.cpp">
       <Filter>Source\Engine\GameObject</Filter>
     </ClCompile>
-    <ClCompile Include="Source\Engine\GameObject\GameObject.cpp">
+    <ClCompile Include="Source\Engine\Scene\GameObject.cpp">
       <Filter>Source\Engine\GameObject</Filter>
     </ClCompile>
-    <ClCompile Include="Source\Engine\GameObject\Transform.cpp">
+    <ClCompile Include="Source\Engine\Scene\Transform.cpp">
       <Filter>Source\Engine\GameObject</Filter>
     </ClCompile>
-    <ClCompile Include="Source\Engine\GameObject\World.cpp">
+    <ClCompile Include="Source\Engine\Scene\World.cpp">
       <Filter>Source\Engine\GameObject</Filter>
     </ClCompile>
     <ClCompile Include="Source\Engine\Gameplay\CharacterController.cpp">
@@ -255,10 +255,10 @@
     <ClCompile Include="Source\Game\Player\PlayerController.cpp">
       <Filter>Source\Game\Player</Filter>
     </ClCompile>
-    <ClCompile Include="Source\Game\Scenes\FirstScene.cpp">
+    <ClCompile Include="Source\Game\Scene\FirstScene.cpp">
       <Filter>Source\Game\Scenes</Filter>
     </ClCompile>
-    <ClCompile Include="Source\Game\Scenes\GameScene.cpp">
+    <ClCompile Include="Source\Game\Scene\GameScene.cpp">
       <Filter>Source\Game\Scenes</Filter>
     </ClCompile>
     <ClCompile Include="ThirdParty\imgui\imgui.cpp">
@@ -323,16 +323,16 @@
     <ClInclude Include="Source\Engine\Debug\WorldPanel.h">
       <Filter>Source\Engine\Debug</Filter>
     </ClInclude>
-    <ClInclude Include="Source\Engine\GameObject\Component.h">
+    <ClInclude Include="Source\Engine\Scene\Component.h">
       <Filter>Source\Engine\GameObject</Filter>
     </ClInclude>
-    <ClInclude Include="Source\Engine\GameObject\GameObject.h">
+    <ClInclude Include="Source\Engine\Scene\GameObject.h">
       <Filter>Source\Engine\GameObject</Filter>
     </ClInclude>
-    <ClInclude Include="Source\Engine\GameObject\Transform.h">
+    <ClInclude Include="Source\Engine\Scene\Transform.h">
       <Filter>Source\Engine\GameObject</Filter>
     </ClInclude>
-    <ClInclude Include="Source\Engine\GameObject\World.h">
+    <ClInclude Include="Source\Engine\Scene\World.h">
       <Filter>Source\Engine\GameObject</Filter>
     </ClInclude>
     <ClInclude Include="Source\Engine\Gameplay\CharacterController.h">
@@ -446,7 +446,7 @@
     <ClInclude Include="Source\Game\Player\PlayerController.h">
       <Filter>Source\Game\Player</Filter>
     </ClInclude>
-    <ClInclude Include="Source\Game\Scenes\GameScene.h">
+    <ClInclude Include="Source\Game\Scene\GameScene.h">
       <Filter>Source\Game\Scenes</Filter>
     </ClInclude>
     <ClInclude Include="ThirdParty\imgui\imconfig.h">

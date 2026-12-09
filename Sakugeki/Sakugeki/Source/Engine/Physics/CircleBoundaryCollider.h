@@ -1,6 +1,6 @@
-#pragma once
+﻿#pragma once
 #include <DxLib.h>
-#include "Engine/GameObject/Transform.h"
+#include "Engine/Scene/Transform.h"
 #include "Engine/Physics/Collider.h"
 
 // 円周の境界コライダ

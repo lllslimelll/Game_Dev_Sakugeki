@@ -1,6 +1,6 @@
-#include <cassert>
-#include "Engine/GameObject/Transform.h"
-#include "Engine/GameObject/GameObject.h"
+﻿#include <cassert>
+#include "Engine/Scene/Transform.h"
+#include "Engine/Scene/GameObject.h"
 #include "Engine/Physics/CollisionManager.h"
 #include "Engine/Physics/Collider.h"
 

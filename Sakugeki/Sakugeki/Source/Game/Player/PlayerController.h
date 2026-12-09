@@ -1,5 +1,5 @@
-#pragma once
-#include "Engine/GameObject/Component.h"
+﻿#pragma once
+#include "Engine/Scene/Component.h"
 
 class Camera;
 class Animator;

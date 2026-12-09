@@ -1,8 +1,8 @@
-#include <cassert>
+﻿#include <cassert>
 #include <cmath>
 #include "Engine/Math/UtilityMath.h"
-#include "Engine/GameObject/Transform.h"
-#include "Engine/GameObject/GameObject.h"
+#include "Engine/Scene/Transform.h"
+#include "Engine/Scene/GameObject.h"
 #include "Engine/Physics/Collider.h"
 #include "Engine/Physics/CapsuleCollider.h"
 #include "Engine/Physics/CollisionManager.h"

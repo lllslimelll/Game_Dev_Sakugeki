@@ -1,4 +1,4 @@
-﻿#include "Engine/GameObject/GameObject.h"
+﻿#include "Engine/Scene/GameObject.h"
 
 GameObject::GameObject(World& world)
 	:

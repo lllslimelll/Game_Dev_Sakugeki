@@ -1,7 +1,7 @@
 ﻿#include <memory>
 #include "Engine/Resource/ResourceManager.h"
-#include "Engine/GameObject/GameObject.h"
-#include "Engine/GameObject/World.h"
+#include "Engine/Scene/GameObject.h"
+#include "Engine/Scene/World.h"
 #include "Engine/Rendering/Mesh.h"
 #include "Engine/Rendering/MeshRenderer.h"
 #include "Engine/Physics/MeshCollider.h"

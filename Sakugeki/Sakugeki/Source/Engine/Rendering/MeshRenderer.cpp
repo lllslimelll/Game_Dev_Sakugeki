@@ -1,5 +1,5 @@
-#include "Engine/GameObject/Transform.h"
-#include "Engine/GameObject/GameObject.h"
+﻿#include "Engine/Scene/Transform.h"
+#include "Engine/Scene/GameObject.h"
 #include "Engine/Rendering/Mesh.h"
 #include "Engine/Rendering/Material.h"
 #include "Engine/Rendering/ModelRenderer.h"

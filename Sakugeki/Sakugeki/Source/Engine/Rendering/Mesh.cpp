@@ -1,6 +1,6 @@
-#include <DxLib.h>
-#include "Engine/GameObject/Transform.h"
-#include "Engine/GameObject/GameObject.h"
+ï»¿#include <DxLib.h>
+#include "Engine/Scene/Transform.h"
+#include "Engine/Scene/GameObject.h"
 #include "Engine/Rendering/Mesh.h"
 
 Mesh::Mesh(GameObject& gameObject, ResourceManager::SRC src)
@@ -44,6 +44,6 @@ void Mesh::ApplyTransform(void)
 {
 	if (!HasHandle()) { return; }
 
-	// ‚¿å‚Ì Transform ‚Ìs—ñ‚ğƒ‚ƒfƒ‹‚É”½‰f‚·‚é
+	// æŒã¡ä¸»ã® Transform ã®è¡Œåˆ—ã‚’ãƒ¢ãƒ‡ãƒ«ã«åæ˜ ã™ã‚‹
 	MV1SetMatrix(handle_, gameObject_.GetTransform().GetMatrix().ToMATRIX());
 }

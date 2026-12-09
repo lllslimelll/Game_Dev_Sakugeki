@@ -1,6 +1,6 @@
-#pragma once
+﻿#pragma once
 #include "Engine/Math/Vector3.h"
-#include "Engine/GameObject/Component.h"
+#include "Engine/Scene/Component.h"
 
 class CapsuleCollider;
 class CollisionManager;

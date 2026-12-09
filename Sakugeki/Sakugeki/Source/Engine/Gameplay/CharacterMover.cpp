@@ -1,9 +1,9 @@
-#include <algorithm>
+﻿#include <algorithm>
 #include <cassert>
-#include "Engine/GameObject/Transform.h"
+#include "Engine/Scene/Transform.h"
 #include "Engine/Math/Quaternion.h"
 #include "Engine/Scene/SceneManager.h"
-#include "Engine/GameObject/GameObject.h"
+#include "Engine/Scene/GameObject.h"
 #include "Engine/Gameplay/CharacterController.h"
 #include "Engine/Gameplay/CharacterMover.h"
 

@@ -1,8 +1,8 @@
-#include <DxLib.h>
-#include "Engine/GameObject/Transform.h"
+﻿#include <DxLib.h>
+#include "Engine/Scene/Transform.h"
 #include "Engine/Rendering/Mesh.h"
 #include "Engine/Scene/SceneManager.h"
-#include "Engine/GameObject/GameObject.h"
+#include "Engine/Scene/GameObject.h"
 #include "Engine/Animation/Animator.h"
 
 Animator::Animator(GameObject& gameObject, const Mesh& mesh)

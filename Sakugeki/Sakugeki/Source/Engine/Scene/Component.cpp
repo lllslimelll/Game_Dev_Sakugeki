@@ -1,5 +1,5 @@
-#include "Engine/GameObject/GameObject.h"  
-#include "Engine/GameObject/Component.h"
+﻿#include "Engine/Scene/GameObject.h"  
+#include "Engine/Scene/Component.h"
 
 Component::Component(GameObject& gameObject)
 	:

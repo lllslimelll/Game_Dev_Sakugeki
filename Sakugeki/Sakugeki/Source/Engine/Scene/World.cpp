@@ -1,7 +1,7 @@
 ﻿#include <algorithm>
 #include "Engine/Physics/CollisionManager.h"
-#include "Engine/GameObject/GameObject.h"
-#include "Engine/GameObject/World.h"
+#include "Engine/Scene/GameObject.h"
+#include "Engine/Scene/World.h"
 
 World::World(void)
 	:

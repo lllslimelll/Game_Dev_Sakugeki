@@ -3,8 +3,8 @@
 #include <memory>
 #include <type_traits>
 #include <utility>
-#include "Engine/GameObject/Transform.h"
-#include "Engine/GameObject/Component.h"
+#include "Engine/Scene/Transform.h"
+#include "Engine/Scene/Component.h"
 
 class World;
 
