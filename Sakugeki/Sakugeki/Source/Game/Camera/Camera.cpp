@@ -1,11 +1,11 @@
-#include <algorithm>
+﻿#include <algorithm>
 #include <DxLib.h>
 #include <EffekseerForDXLib.h>
 #include "Engine/Input/Input.h"
 #include "Engine/Scene/SceneManager.h"
-#include "Engine/GameObject/Transform.h"
+#include "Engine/Scene/Transform.h"
 #include "Engine/Math/UtilityMath.h"
-#include "Engine/GameObject/GameObject.h"
+#include "Engine/Scene/GameObject.h"
 #include "Engine/Physics/SphereCollider.h"
 #include "Engine/Physics/CollisionManager.h"
 #include "Engine/Physics/ContactPoint.h"
